@@ -1,0 +1,2 @@
+@echo off
+C:\Windows\System32\cmd.exe /k C:\Users\govil\AppData\Local\Programs\Python\Python310\python.exe "c:\Users\govil\OneDrive\Documents\Python projects\finance_tracker\credit_tracker.py"
